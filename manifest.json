@@ -1,0 +1,8 @@
+{
+  "name": "Sandwich Smart AI Study Planner",
+  "short_name": "Sandwich",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#fff8e1",
+  "theme_color": "#ff7043"
+}
